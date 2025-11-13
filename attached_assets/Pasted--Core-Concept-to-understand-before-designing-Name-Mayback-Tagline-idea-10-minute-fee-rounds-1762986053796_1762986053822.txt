@@ -1,0 +1,343 @@
+💥 Core Concept (to understand before designing)
+
+Name: Mayback
+
+Tagline idea: “10-minute fee rounds for the traders who move the market.”
+
+What it does:
+
+Every 10 minutes, Mayback looks at all connected Solana wallets.
+
+It calculates which wallets did the most trading volume in that 10-minute window (buys + sells, across supported tokens).
+
+It takes 100% of the creator fees from that period and redistributes them proportionally to those top traders.
+
+More volume in that window = bigger share of the fee pool.
+
+Think of it as “volume mining” or cashback mayhem for Pumpfun-style traders.
+
+The page does not actually have to handle real Solana logic or real fees; it just needs to visually and clearly explain the mechanic and show a mock live round UI.
+
+🎨 Visual Style & Colours
+
+Use a clean, minimal but degen-themed style.
+
+Primary colours:
+
+White: #FFFFFF (dominant background)
+
+Mayhem Red: a strong, slightly neon red like #FF1744 or #FF0033 (for accents, headings, buttons, highlights)
+
+Secondary colours:
+
+Dark text: near-black #0B0B0F or #111111
+
+Soft grey for secondary text or borders: #E5E5E5 / #B0B0B0
+
+Use white background overall, red as the accent colour, and black/dark grey for text. The vibe should be:
+
+modern
+
+sharp
+
+“mayhem but controlled”
+
+easy to read and not cluttered
+
+Typography:
+
+Use a bold, geometric sans-serif for headings (like SF Pro, Inter, or similar).
+
+Use a smooth sans-serif for body text (slightly lighter weight).
+
+Headings in uppercase for the Mayback logo and section titles.
+
+🧨 Hero Section & Intro Animation
+
+At the very top of the page, build a full-width hero section that vertically centers the main content.
+
+Animated Logo Text:
+
+Large text in the center: MAYBACK in all caps.
+
+Use Mayhem Red for “MAY” and black/dark for “BACK”, or a subtle gradient from red to black.
+
+On page load, animate:
+
+Each letter of “MAYBACK” sliding up slightly with a small delay between letters (staggered animation).
+
+A soft red glow behind the word that pulses once or twice then fades to a subtle glow.
+
+Add a glitch or flicker effect just once upon load (like a digital distortion, very subtle).
+
+Tagline Animation (under the logo):
+
+Under “MAYBACK”, show an animated tagline, e.g.:
+“10-minute fee rounds for the traders who move the market.”
+
+The tagline can:
+
+fade in after the logo,
+
+maybe “type in” character-by-character using a typing animation.
+
+Central Hero Visual / Animation:
+In the middle/right of the hero (or behind the text), create a visual representation of the 10-minute round:
+
+A circular countdown ring:
+
+Looks like a timer ring with a red stroke around a faint grey circle.
+
+A number in the center shows something like: 07:23 (minutes:seconds remaining in the current round).
+
+Animate the ring slowly decreasing as if the 10-minute window is counting down.
+
+This can be a simple CSS animation or JavaScript-driven mock timer (doesn’t have to be accurate to real time; just loop a 10-minute cycle visually).
+
+Under the timer, show text like:
+
+Current Round: #128
+
+Fee Pool (mock): 3.42 SOL
+
+Active Traders: 47
+
+This timer + pool visual should feel like the central mechanic of Mayback.
+
+Hero Call-to-Action buttons:
+
+Primary button: Launch App (red background, white text, bold, rounded).
+
+Secondary button: How Mayback Works (outline style with red border and white background, scrolls down to the explanation section when clicked).
+
+Ensure subtle hover effects:
+
+Buttons slightly scale up on hover.
+
+Red becomes slightly brighter.
+
+Drop shadow appears slightly stronger.
+
+🧱 Page Layout & Sections
+
+Make it a single-page layout with smooth scroll navigation. Include a sticky top navigation bar.
+
+1. Navigation Bar (Sticky)
+
+At the top:
+
+Left: mini “Mayback” wordmark (smaller version of the hero logo, simpler, no animation).
+
+Right: navigation items:
+
+“How It Works”
+
+“Live Rounds”
+
+“Why Traders Care”
+
+“FAQ”
+
+“X (Twitter)” button
+
+The X button should be a small red pill-shaped button with text: Follow on X.
+
+The navbar should have a white background, a very thin bottom border in light grey, and slightly transparent so it feels light, but becomes fully opaque on scroll.
+
+2. “How It Works” Section
+
+Directly below the hero, create a section with a 3-step visual layout.
+
+Title: How Mayback Works in big bold text.
+
+Under the title, a short explanation:
+
+“Mayback tracks trading volume in rolling 10-minute windows. The wallets that move the most size get the biggest share of the creator fees for that round.”
+
+Then, create three horizontally aligned cards (responsive: stacked on mobile):
+
+Card 1 – “Trade”
+
+Icon: simple red arrow or candlestick-style graphic.
+
+Title: 1. Trade in the Mayback window
+
+Text: Explain that any supported trades (buys + sells) during a given 10-minute window count toward a wallet’s volume.
+
+Card 2 – “Climb”
+
+Icon: a rising bar chart.
+
+Title: 2. Climb the volume leaderboard
+
+Text: Explain that Mayback ranks wallets by trading volume in that round and shows them in a live leaderboard.
+
+Card 3 – “Collect”
+
+Icon: small red coin stack or SOL icon-style shape.
+
+Title: 3. Collect fee rewards automatically
+
+Text: Explain that 100% of creator fees from that window are split proportionally among top wallets, based on their share of volume.
+
+Use a light card style:
+
+White background
+
+Soft shadow
+
+Thin border in light grey
+
+Red accent line at the top of each card
+
+Add slight hover lift (translateY(-4px) and stronger shadow).
+
+3. “Live Rounds” Section (Leaderboard UI)
+
+Create a section that looks like a dashboard preview for a current round. This is mock data only, but it should feel live.
+
+Title: Live Round Preview
+
+Layout: two main columns on desktop (stacked on mobile):
+
+Left Column – Round Info Panel
+
+Card showing:
+
+Round: #128
+
+Time Left: 07:23 (sync this visually with the hero timer if possible, or just animate separately).
+
+Total Volume (mock): 142.8 SOL
+
+Fee Pool (mock): 3.42 SOL
+
+Use red text for the numbers and emphasize them.
+
+Add a thin progress bar under “Time Left” with red filling from right to left as the round progresses.
+
+Right Column – Leaderboard Table
+
+A clean table with columns:
+
+Rank
+
+Wallet
+
+Volume (SOL)
+
+% of Pool
+
+Expected Reward (SOL)
+
+Use mock, truncated wallet addresses like:
+
+1. 8xJf…92Qa — 60.0 — 42.0% — 1.44
+
+2. 3PfL…h77C — 40.0 — 28.0% — 0.96
+
+3. Fk9D…0zLs — 20.0 — 14.0% — 0.48
+
+etc.
+
+Highlight the top row with a faint red background strip.
+
+Animate rows slightly on hover (tiny scale or shadow).
+
+This section should clearly visually convey how Mayback distributes fees in a round.
+
+4. “Why Traders Care” Section
+
+Explain the value prop in 3 short bold blocks.
+
+Title: Why Mayback Matters for Traders
+
+Create three feature blocks:
+
+“Earn While You Trade”
+
+Explain: Instead of fees just going to platforms and devs, Mayback returns 100% of creator fees back to the most active wallets.
+
+“Short, Addictive 10-Minute Rounds”
+
+Explain: The short window makes everything feel like a game or tournament. Traders can jump in, grind a round, and see immediate outcomes.
+
+“Pure On-Chain Performance”
+
+Explain: Rewards are based on raw volume and activity, not clout, follower count, or social status.
+
+Use red icons or simple abstract shapes next to each heading.
+
+5. Optional “For Builders / For Ecosystem” Strip
+
+Below that, include a slim strip section with two mini cards side-by-side:
+
+For Traders: “Get back a share of the fees you generate.”
+
+For Builders: “Incentivise real volume on your token by plugging into Mayback’s fee flywheel.”
+
+Simple, just to show it’s not only trader-facing.
+
+6. FAQ Section
+
+Add an FAQ section with collapsible accordions.
+
+Title: FAQ
+
+Suggested questions:
+
+“Does Mayback hold my funds?”
+
+Answer: No. Explain that Mayback only redistributes creator fees; trading funds stay in users’ wallets or on the DEX/launchpad.
+
+“How are the 10-minute rounds calculated?”
+
+Answer: Each round looks at all trades in that window and ranks wallets by volume.
+
+“What happens if there’s low volume in a round?”
+
+Answer: Smaller fee pool, but easier to win; keep it degen.
+
+“Is this live on mainnet?”
+
+Answer: In your copy, you can phrase this as “Mayback is still in early development; this site is for concept and UI preview.”
+
+Style the FAQ accordions with simple red chevrons and smooth open/close animations.
+
+7. Footer
+
+At the very bottom:
+
+Minimal footer with:
+
+Left: © Mayback 2025
+
+Right: small text links: Docs (coming soon) · X · Contact
+
+Keep it light grey text to not distract.
+
+⚙️ Technical / Interaction Requirements
+
+Use HTML, CSS, and JavaScript only (no heavy frameworks needed).
+
+Make the layout fully responsive:
+
+On mobile: stack sections, center-align important content, ensure hero text and timer look good on small screens.
+
+On desktop: use nice spacing, max-width containers, and generous padding.
+
+Animations & micro-interactions:
+
+Intro animation for MAYBACK logo and tagline on load (once).
+
+Smooth scroll when clicking navbar items.
+
+Timer ring animation for the hero and the Live Rounds section.
+
+Hover transitions for cards, table rows, and buttons using transition: all 0.2s ease.
+
+Use well-structured, semantic HTML sections with clear class names (e.g. .hero, .how-it-works, .live-rounds, .why-traders, .faq, .footer).
+
+The goal is a polished, crisp, degen-feeling landing page that perfectly explains Mayback:
+
+“Every 10 minutes, the wallets with the highest trading volume get 100% of the creator fees, split proportionally by volume. That’s it. Simple, brutal, fair.”
